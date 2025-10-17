@@ -1,0 +1,27 @@
+ul {
+    color: rgb(255, 251, 0);
+    font-size: 25px;
+}
+
+li {
+    margin-bottom: 15px;
+}
+
+#ONE {
+    color: rgb(255, 0, 0);
+}
+
+#TWO {
+    color: rgb(102, 0, 255);
+}
+
+h1 {
+    font-size: 50px;
+    text-align: left;
+}
+
+p {
+    font-size: 30px;
+    text-align: left;
+    color: rgb(0, 255, 0);
+}
