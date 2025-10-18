@@ -1,2 +1,2 @@
-alert("HELLO");
+alert("Hello");
 alert("this is assignment");
