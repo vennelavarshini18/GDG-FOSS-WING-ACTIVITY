@@ -1,0 +1,14 @@
+body {
+        background: linear-gradient(to right, black,green, black);       
+}
+h1 {
+    font-family: Brush Script;
+    color:  rgb(255, 237, 211);
+    font-size: 40px;
+    text-align: center;
+}
+p {
+    color: white        ;
+    font-size: 20px;
+  
+}
